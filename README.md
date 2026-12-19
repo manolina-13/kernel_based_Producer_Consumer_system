@@ -86,3 +86,14 @@ sudo rmmod pc_module
 
 ### Quit
 ![Quit](Quit.png)
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+
+## Contact
+
+*   **GitHub:** [manolina-13](https://github.com/manolina-13)
+*   **Email:** manolinadas2004@gmail.com
