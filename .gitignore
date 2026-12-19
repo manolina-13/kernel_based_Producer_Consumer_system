@@ -1,0 +1,14 @@
+# Kernel build artifacts
+*.ko
+*.o
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+.tmp_versions/
+Module.symvers
+modules.order
+
+# User-space binaries
+user/pc_tui
+user/pc_stress
